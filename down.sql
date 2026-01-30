@@ -1,11 +1,7 @@
 
-DELETE FROM ai_tools WHERE name IN (
-  'Semrush', 'Surfer SEO', 'MarketMuse', 'Frase', 'Adcreative.ai', 'Jasper Art',
-  'Lately', 'Predis.ai', 'Brandwatch', 'Seventh Sense', 'Phrasee', 'Persado',
-  'Crayon', 'Pathmatics', 'Albert',
-  'Khan Academy AI', 'Quizlet AI', 'Duolingo', 'Coursera', 'Semantic Scholar',
-  'Consensus', 'Elicit', 'Scholarcy', 'Explain Paper', 'Scite', 'Jenni AI',
-  'Paperpal', 'QuillionZ', 'Gradescope', 'Century Tech',
-  'Scenario', 'Luma AI', 'Meshy', 'Spline AI', 'Polycam', 'Kaedim', 'Sloyd',
-  'Masterpiece Studio', 'Promethean AI', 'Kinetix'
-);
+DROP INDEX idx_tool_updates_tool_id;
+DROP TABLE tool_updates;
+DROP INDEX idx_ai_tools_name;
+DROP INDEX idx_ai_tools_verified;
+DROP INDEX idx_ai_tools_category;
+DROP TABLE ai_tools;
